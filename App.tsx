@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 
 type Lang = 'en' | 'ar';
 const mapUrl = 'https://maps.app.goo.gl/EUQozFQjotw54o1ZA';
-const illustration = '/images/wedding-watercolor.png';
+const illustration = `${import.meta.env.BASE_URL}images/wedding-watercolor.png`;
 const copy = {
   en: {
     invitation: 'A LITTLE BOOK OF OUR FOREVER', open: 'Open Our Story', hint: 'Some stories are meant to be shared.',
