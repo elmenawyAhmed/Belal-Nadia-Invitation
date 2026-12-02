@@ -1,0 +1,10 @@
+{
+  "description": "Explore Belal and Nadia’s bilingual wedding and engagement invitation through an interactive storybook, with event details, a countdown, music, and directions.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
